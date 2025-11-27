@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "name": "AquaFresh Bottle",
+        "brand": "AquaFresh",
+        "capacity_ml": 500,
+        "material": "Plastic",
+        "price": 25,
+        "inStock": true,
+        "image": "https://via.placeholder.com/200x200?text=AquaFresh+500ml"
+    },
+    {
+        "id": 2,
+        "name": "PureDrop Steel Bottle",
+        "brand": "PureDrop",
+        "capacity_ml": 750,
+        "material": "Stainless Steel",
+        "price": 320,
+        "inStock": true,
+        "image": "https://via.placeholder.com/200x200?text=PureDrop+Steel"
+    },
+    {
+        "id": 3,
+        "name": "HydroMax Sports Bottle",
+        "brand": "HydroMax",
+        "capacity_ml": 1000,
+        "material": "Plastic",
+        "price": 180,
+        "inStock": false,
+        "image": "https://via.placeholder.com/200x200?text=HydroMax+Sports"
+    },
+    {
+        "id": 4,
+        "name": "EcoGlass Premium Bottle",
+        "brand": "EcoGlass",
+        "capacity_ml": 600,
+        "material": "Glass",
+        "price": 250,
+        "inStock": true,
+        "image": "https://via.placeholder.com/200x200?text=EcoGlass+600ml"
+    },
+    {
+        "id": 5,
+        "name": "CoolSpring Kids Bottle",
+        "brand": "CoolSpring",
+        "capacity_ml": 400,
+        "material": "Plastic",
+        "price": 90,
+        "inStock": true,
+        "image": "https://via.placeholder.com/200x200?text=CoolSpring+Kids"
+    },
+    {
+        "id": 6,
+        "name": "ThermoPro Hot/Cold Bottle",
+        "brand": "ThermoPro",
+        "capacity_ml": 900,
+        "material": "Steel",
+        "price": 450,
+        "inStock": true,
+        "image": "https://via.placeholder.com/200x200?text=ThermoPro+900ml"
+    },
+    {
+        "id": 7,
+        "name": "EcoSafe Bamboo Bottle",
+        "brand": "EcoSafe",
+        "capacity_ml": 650,
+        "material": "Bamboo + Glass",
+        "price": 380,
+        "inStock": false,
+        "image": "https://via.placeholder.com/200x200?text=EcoSafe+Bamboo"
+    },
+    {
+        "id": 8,
+        "name": "FitRunner Gym Bottle",
+        "brand": "FitRunner",
+        "capacity_ml": 1200,
+        "material": "Plastic",
+        "price": 220,
+        "inStock": true,
+        "image": "https://via.placeholder.com/200x200?text=FitRunner+1200ml"
+    },
+    {
+        "id": 9,
+        "name": "CrystalPure Glass Bottle",
+        "brand": "CrystalPure",
+        "capacity_ml": 550,
+        "material": "Glass",
+        "price": 300,
+        "inStock": true,
+        "image": "https://via.placeholder.com/200x200?text=CrystalPure+Glass"
+    },
+    {
+        "id": 10,
+        "name": "UltraSteel Pro",
+        "brand": "UltraSteel",
+        "capacity_ml": 800,
+        "material": "Stainless Steel",
+        "price": 520,
+        "inStock": true,
+        "image": "https://via.placeholder.com/200x200?text=UltraSteel+800ml"
+    }
+]
